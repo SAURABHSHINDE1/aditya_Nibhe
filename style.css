@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 5px;
+    box-sizing: border-box;
+
+}
+
+body,html{
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+.card{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    border: 2px solid black;
+}
+.cardimg{
+    width: 25%;
+    /* background-color: gray; */
+    /* border: 1px solid gray; */
+}
+
+.cardinfo{
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    /* background-color: aqua; */
+    /* border: 1px solid gray; */
+}
+
+.button{
+    background-color: darkred;
+    padding: 10px;
+    border-radius: 5px;
+    width: fit-content;
+    color: white;
+}
+.cardbutton{
+
+    background-color: yellow;
+    padding: 10px;
+    width: fit-content;
+    border-radius: 50px;
+}
+.price{
+    font-size:xx-large;
+}
+
+.para1{
+    color: rgb(65, 64, 64);
+}
+.para{
+    font-size: x-large;
+}
+
+
